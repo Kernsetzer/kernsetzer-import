@@ -6,6 +6,7 @@ edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.92"
 repository = "https://github.com/Kernsetzer/kernsetzer-import"
+homepage = "https://kernsetzer.app/open-source"
 
 readme = "README.md"
 

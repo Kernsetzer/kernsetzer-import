@@ -1,6 +1,6 @@
 # kernsetzer-import
 
-Manuscript importers of Kernsetzer, a
+Manuscript importers of [Kernsetzer](https://kernsetzer.app/), a
 book-formatting app for self-publishing authors. Reads `.docx` and Markdown
 into the document model of
 [kernsetzer-model](https://github.com/Kernsetzer/kernsetzer-model). Odd input
